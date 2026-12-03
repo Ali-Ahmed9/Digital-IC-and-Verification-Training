@@ -37,4 +37,4 @@ The lab also focuses on diagnosing RTL-to-gate-level mismatches and correcting t
 
 ======================================================
 
-[LAb9_b _sol.pdf](https://github.com/user-attachments/files/35828875/LAb9_b._sol.pdf)
+[Lab 10.pdf](https://github.com/user-attachments/files/35828947/Lab.10.pdf)
