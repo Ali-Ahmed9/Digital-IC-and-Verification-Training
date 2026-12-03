@@ -6,6 +6,7 @@ This folder contains three practical exercises covering SPI synthesis, timing co
 
 ## Lab 07 — SPI Master Synthesis and Static Timing Analysis
 Synthesize an SPI Master using Cadence Genus, compare constrained and unconstrained synthesis, analyze timing reports, investigate setup violations, estimate maximum operating frequency, and perform post-synthesis gate-level simulation.
+
 ======================================================
 
 ## Lab 08 — Genus Constraints for a Simple SPI Core
