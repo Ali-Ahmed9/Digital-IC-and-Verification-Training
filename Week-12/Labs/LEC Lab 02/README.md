@@ -35,5 +35,5 @@ how formal equivalence identifies sequential mismatches.
 
 ## Here is the solved Pdf of LEC Lab 2:
 
-[Lab_2_Student_Manual.docx](https://github.com/user-attachments/files/35880141/Lab_2_Student_Manual.docx)
+[LEC Lac_2.docx](https://github.com/user-attachments/files/35880290/LEC.Lac_2.docx)
 
