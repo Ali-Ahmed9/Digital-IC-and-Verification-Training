@@ -36,5 +36,5 @@ A controlled carry-output bug is introduced to observe how the equivalence tool 
 ======================================================
 ## Here is a Pdf of the solved LEC Lab 1:
 
-[Lab_1_Student_Manual.docx](https://github.com/user-attachments/files/35880034/Lab_1_Student_Manual.docx)
+[LEC Lab_1.docx](https://github.com/user-attachments/files/35880274/LEC.Lab_1.docx)
 
