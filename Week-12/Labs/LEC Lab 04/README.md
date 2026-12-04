@@ -61,4 +61,6 @@ The packet statistics engine includes:
 
 ## Here is the Solved Pdf of LEC Lab 4:
 
+[Lab_4_Student_Manual.docx](https://github.com/user-attachments/files/35880269/Lab_4_Student_Manual.docx)
+
 
