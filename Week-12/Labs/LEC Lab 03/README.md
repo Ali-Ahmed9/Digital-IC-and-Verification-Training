@@ -1,3 +1,4 @@
+
 ## LEC Lab 03 — Black Boxes and Equivalence Scope
 ======================================================
 ## Overview
@@ -35,4 +36,4 @@ The exercise demonstrates why a PASS result must be interpreted in the context o
 
 ## Here is the Solved Pdf of LEC Lab 3:
 
-
+[Lab_3_Student_Manual.docx](https://github.com/user-attachments/files/35880253/Lab_3_Student_Manual.docx)
