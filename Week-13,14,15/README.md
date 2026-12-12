@@ -1,106 +1,120 @@
-# Week 13 — Introduction to ASIC Physical Design
+# Week 13 — ASIC Physical Design Lectures
+======================================================
 
-## Overview
+This folder contains lecture slides and learning materials covering the ASIC Physical Design flow, from floorplanning and placement to Clock Tree Synthesis (CTS), routing, timing signoff, and chip finishing.
 
-Week 13 marks the transition from Digital ASIC Front-End Design to Physical Design (Back-End). The focus is on understanding the ASIC Physical Design flow, floorplanning, placement, power planning, and the tools and files used during physical implementation.
+======================================================
 
-The practical sessions introduce Cadence Innovus for Place and Route (PnR), Cadence Voltus for power and rail analysis, and Calibre for physical verification.
+## Lecture 01 — Introduction to Physical Design and Floorplanning
 
-## Lectures
-
-The first two lectures introduce the fundamentals of ASIC Physical Design.
-
-### Lecture 01 — Introduction to Physical Design and Floorplanning
-
-Topics covered:
+### Topics Covered
 - Introduction to ASIC Physical Design
 - RTL-to-GDSII implementation flow
 - Transition from logical synthesis to physical implementation
-- Physical Design flow overview
-- Floorplanning objectives and inputs/outputs
+- Floorplanning inputs, outputs, and objectives
 - I/O ring and chip-size estimation
-- Core utilization and netlist unification
+- Utilization and netlist unification
 - Hard macro placement
 - Placement regions, blockages, and halos
-- Flat versus hierarchical design
-- Power planning fundamentals
+- Hierarchical design and time budgeting
+- Power planning and power distribution
 - IR drop and electromigration (EM)
-- Power distribution networks and power-grid creation
+- Power-grid creation and early rail analysis
 
-### Lecture 02 — Placement
+======================================================
 
-Topics covered:
-- Introduction to placement
+## Lecture 02 — Placement
+
+### Topics Covered
+- Placement fundamentals and implementation flow
 - Global and detailed placement
-- Placement flow and objectives
-- Random and analytical placement
+- Random placement and analytical placement
 - Simulated annealing
-- Placement cost functions and calculations
+- Placement cost functions
 - Recursive partitioning
 - Placement legalization
 - Timing-driven placement
 - Congestion analysis and congestion maps
 - Congestion-driven placement
-- Placement strategies and optimization
+- Placement optimization in Innovus
 
-Additional lecture materials will be added as they are covered.
+======================================================
 
-## Labs
+## Lecture 03 — Clock Tree Synthesis (CTS)
 
-This section contains five practical exercises covering ASIC Physical Design implementation, required design files, Place and Route, power analysis, and physical verification.
+### Topics Covered
+- Introduction to Clock Tree Synthesis
+- Clock cycle time and pipelining
+- Setup time, hold time, and flip-flop delay
+- Clock skew and jitter
+- Implications of clocking on timing, power, signal integrity, and area
+- Clock distribution and clock routing challenges
+- Clock synthesis approaches and clock tree structures
+- H-tree clock distribution
+- Clock grids and clock spines
+- Active skew management and deskewing
+- Clock concurrent optimization
+- CTS sources, sinks, and skew groups
+- Stop, ignore, and exclude pins
+- Clock insertion delay and clock net routing
+- Clock tree analysis and optimization
+- Post-CTS interface timing
+- Clock generation and local clock generation
+- Clock Domain Crossing (CDC)
+- Synchronizers and synchronization schemes
 
-### Lab 01 — ASIC Physical Design Implementation Flow
-Introduction to the fundamental stages of Physical Design and the use of CAD tools, including floorplanning, power planning, placement, CTS, routing, STA, and physical verification.
+======================================================
 
-### Lab 02 — Important Files Required for ASIC Design
-Study of the essential files used throughout the ASIC implementation flow, including Verilog netlists, SDC, technology files, LEF, GDSII, SPEF, power-intent files, configuration files, and DRC/LVS reports.
+## Lecture 04 — Routing
 
-### Lab 03 — Automated Place and Route (APR / PnR)
-Practical introduction to the Place and Route flow, including design preparation, floorplanning, power planning, placement, CTS, routing, timing optimization, and physical verification.
+### Topics Covered
+- Introduction to routing and routing challenges
+- Routing flow and problem formulation
+- Routing algorithms and grid assumptions
+- Maze routing and maze routing expansion
+- Routing blockages and multi-point nets
+- Multi-layer routing and non-uniform grid costs
+- Global routing and divide-and-conquer approaches
+- Routing in practice
+- Layer stacks
+- Global route and congestion maps
+- Detailed routing
+- Timing-driven routing
+- Signal Integrity (SI) and SI multi-aggressor timing analysis
+- Signal integrity solutions
+- Design for Manufacturing (DFM)
+- Via optimization and wire spreading
+- Routing in Innovus/Encounter
 
-### Lab 04 — Power and Rail Analysis
-Introduction to Cadence Voltus power integrity analysis, including library characterization, static and dynamic power analysis, and early rail analysis.
+======================================================
 
-### Lab 05 — Physical Verification: DRC, LVS, and ERC
-Introduction to Calibre physical verification tools, layout inspection, Design Rule Check (DRC), Layout Versus Schematic (LVS), and Electrical Rule Check (ERC).
+## Lecture 05 — Timing Signoff and Chip Finishing
 
-## Innovus Reference Material
+### Topics Covered
 
-The folder also includes the Cadence Innovus 18.1 Rapid Adoption Kit (RAK), covering:
-- Innovus setup and GUI introduction
-- Design import and database management
-- Flat implementation flow
-- Placement and pre-CTS optimization
-- Early global routing and RC extraction
-- Timing analysis and Clock Tree Synthesis
-- Post-CTS optimization
-- NanoRoute and post-route optimization
-- Design verification and data export
+**Timing Signoff**
+- Additional timing margins
+- Signoff timing
+- Best-case and worst-case timing (BC-WC)
+- On-chip variation (OCV)
+- Clock Reconvergence Pessimism Removal (CRPR)
+- Advanced On-Chip Variation (AOCV)
+- Parametric On-Chip Variation (POCV)
+- Path-based and graph-based analysis
 
-## Notes
+**Chip Finishing**
+- RC extraction
+- Aging considerations
+- General signoff timing flow
+- Chip finishing and signoff overview
+- Filler cell insertion
+- Metal density fill
+- Antenna fixing
 
-This folder contains handwritten lecture notes in PDF format and additional reference material related to ASIC Physical Design.
+**Physical Verification and Reliability**
+- IR Drop and Electromigration (EM) analysis
+- Logic Equivalence Checking (LEC)
+- Physical layout verification
+- Resolution Enhancement Techniques (RET)
 
-## Tools and Technologies
-
-- Cadence Innovus
-- Cadence Voltus
-- Calibre
-- ASIC Place and Route (PnR)
-- Static Timing Analysis (STA)
-- LEF, LIB, SDC, SPEF, and GDSII
-- Physical Verification: DRC, LVS, and ERC
-
-## Learning Outcomes
-
-By completing these lectures and practical exercises, the aim is to:
-- Understand the complete ASIC Physical Design flow.
-- Identify the inputs required for physical implementation.
-- Understand floorplanning and placement concepts.
-- Become familiar with Cadence Innovus.
-- Understand power distribution and rail analysis.
-- Understand physical verification and manufacturing design rules.
-
----
-
-**Note:** This repository will be updated as additional lectures, lab exercises, reports, and practical results are completed.
+======================================================
